@@ -76,3 +76,8 @@ python -B screen.py scratch/[0-9]*.[pobsrmf][0-9]*
 ```
 
 Export `CHECKER` before screening. `screen.py` polishes each vector file and compares the independently certified upper bound with the retained one. When the bound decreases it runs the unmodified checker on a temporary submission and writes the best combined result to `scratch/candidate.json` and its report to `scratch/candidate.txt`. It leaves the submitted file unchanged.
+
+
+## Note on $N = 161$ and literature context
+
+The from-scratch $N = 161$ packing ($c_{\mathrm{hi}} = 0.958127159881111$, 311 contacts) beats the frozen benchmark table entry (`0.958127174616`) and reproduces Henry Cohn's Table of Spherical Codes (https://spherical-codes.org/, 2026-11-24 entry `0.958127159882`) rather than setting a new record beyond Cohn's table.
